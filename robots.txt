@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
+Disallow: /CLAUDE
+Disallow: /github
+Disallow: /resources/README
+Disallow: /uploads/
+Disallow: /screenshots/
 
-Sitemap: https://bezlab.co.kr/sitemap.xml
+Sitemap: https://www.bezlab.co.kr/sitemap.xml
