@@ -39,7 +39,8 @@ nav {
   border-bottom: 1px solid var(--border); flex-wrap: nowrap;
 }
 .nav-brand { font-weight: 800; font-size: 21px; letter-spacing: -0.04em; color: var(--primary); margin-right: auto; display: flex; align-items: center; gap: 8px; line-height: 1; }
-.nav-brand img { width: auto; height: 34px; flex-shrink: 0; }
+.nav-brand img { width: auto; height: 34px; max-width: 100%; object-fit: contain; object-position: left center; flex-shrink: 0; }
+@media (max-width: 400px) { .nav-brand img { height: 30px; } }
 .nav-brand small { display: none; }
 .nav-links { display: flex; gap: 2px; list-style: none; flex-shrink: 0; }
 .nav-links a { font-size: 16px; font-weight: 700; color: var(--foreground); padding: 6px 10px; border-radius: var(--radius); transition: background 0.15s; white-space: nowrap; }
